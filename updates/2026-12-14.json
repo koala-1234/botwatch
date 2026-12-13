@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-14",
+  "added": [
+    {
+      "handle": "bybiykorea",
+      "id": "2130905061983506432",
+      "score": 1,
+      "appeal_score": 0,
+      "detection_count": 1,
+      "first_reported": "2026-12-14",
+      "updated": "2026-12-14"
+    },
+    {
+      "handle": "Ksymxn",
+      "id": "2037916758208557056",
+      "score": 1,
+      "appeal_score": 0,
+      "detection_count": 1,
+      "first_reported": "2026-12-14",
+      "updated": "2026-12-14"
+    },
+    {
+      "handle": "Lafarozoo",
+      "id": "2125135606850461696",
+      "score": 1,
+      "appeal_score": 0,
+      "detection_count": 1,
+      "first_reported": "2026-12-14",
+      "updated": "2026-12-14"
+    },
+    {
+      "handle": "minzeug",
+      "id": "2100224713087987712",
+      "score": 1,
+      "appeal_score": 0,
+      "detection_count": 1,
+      "first_reported": "2026-12-14",
+      "updated": "2026-12-14"
+    },
+    {
+      "handle": "moneybrief_kr",
+      "id": "2128049948977737728",
+      "score": 1,
+      "appeal_score": 0,
+      "detection_count": 1,
+      "first_reported": "2026-12-14",
+      "updated": "2026-12-14"
+    },
+    {
+      "handle": "niceday8484",
+      "id": "2029047782720557056",
+      "score": 1,
+      "appeal_score": 0,
+      "detection_count": 1,
+      "first_reported": "2026-12-14",
+      "updated": "2026-12-14"
+    },
+    {
+      "handle": "qtradermaster",
+      "id": "2130038715561226240",
+      "score": 1,
+      "appeal_score": 0,
+      "detection_count": 1,
+      "first_reported": "2026-12-14",
+      "updated": "2026-12-14"
+    },
+    {
+      "handle": "to7ya3",
+      "id": "2127406112987398144",
+      "score": 1,
+      "appeal_score": 0,
+      "detection_count": 1,
+      "first_reported": "2026-12-14",
+      "updated": "2026-12-14"
+    },
+    {
+      "handle": "ufssdf9871",
+      "id": "949962352434200578",
+      "score": 1,
+      "appeal_score": 0,
+      "detection_count": 1,
+      "first_reported": "2026-12-14",
+      "updated": "2026-12-14"
+    },
+    {
+      "handle": "whitetigergroup",
+      "id": "1407949548039720962",
+      "score": 1,
+      "appeal_score": 0,
+      "detection_count": 1,
+      "first_reported": "2026-12-14",
+      "updated": "2026-12-14"
+    },
+    {
+      "handle": "wntlrsjrnf",
+      "id": "1864477945496260609",
+      "score": 1,
+      "appeal_score": 0,
+      "detection_count": 1,
+      "first_reported": "2026-12-14",
+      "updated": "2026-12-14"
+    },
+    {
+      "handle": "Yeonhokan",
+      "id": "2124751638808469504",
+      "score": 1,
+      "appeal_score": 0,
+      "detection_count": 1,
+      "first_reported": "2026-12-14",
+      "updated": "2026-12-14"
+    }
+  ],
+  "removed": [],
+  "score_changed": [],
+  "refreshed": [],
+  "human_added": [],
+  "human_removed": [],
+  "mixed_added": [],
+  "mixed_removed": [],
+  "falsepos_added": [],
+  "falsepos_removed": [],
+  "pending_added": [],
+  "pending_removed": [],
+  "appeal_changed": [
+    {
+      "handle": "kenmiryam",
+      "id": "64163139",
+      "score": 1,
+      "from": null,
+      "to": "excluded"
+    },
+    {
+      "handle": "Zhao_x_BNB",
+      "id": "100108639",
+      "score": 1,
+      "from": null,
+      "to": "excluded"
+    }
+  ]
+}
