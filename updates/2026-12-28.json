@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-28",
+  "added": [
+    {
+      "handle": "bidreamlucky",
+      "id": "2133704992548921344",
+      "score": 1,
+      "appeal_score": 0,
+      "detection_count": 1,
+      "first_reported": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "handle": "cool_zireum",
+      "id": "2133798414521667584",
+      "score": 1,
+      "appeal_score": 0,
+      "detection_count": 1,
+      "first_reported": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "handle": "dddd1245647447",
+      "id": "2081988381488332800",
+      "score": 1,
+      "appeal_score": 0,
+      "detection_count": 1,
+      "first_reported": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "handle": "DocuraF",
+      "id": "2746224490",
+      "score": 1,
+      "appeal_score": 0,
+      "detection_count": 1,
+      "first_reported": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "handle": "gimtaeggyu60354",
+      "id": "1662242917325602816",
+      "score": 1,
+      "appeal_score": 0,
+      "detection_count": 1,
+      "first_reported": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "handle": "gimtaeseon86786",
+      "id": "1755587926363451392",
+      "score": 1,
+      "appeal_score": 0,
+      "detection_count": 1,
+      "first_reported": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "handle": "Jeoungaxi4u",
+      "id": "2136355504981176320",
+      "score": 1,
+      "appeal_score": 0,
+      "detection_count": 1,
+      "first_reported": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "handle": "jh07777",
+      "id": "1637069256222441472",
+      "score": 1,
+      "appeal_score": 0,
+      "detection_count": 1,
+      "first_reported": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "handle": "luzmaria1313",
+      "id": "3776309247",
+      "score": 1,
+      "appeal_score": 0,
+      "detection_count": 1,
+      "first_reported": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "handle": "xert9016",
+      "id": "4565878452",
+      "score": 1,
+      "appeal_score": 0,
+      "detection_count": 1,
+      "first_reported": "2026-12-28",
+      "updated": "2026-12-28"
+    }
+  ],
+  "removed": [],
+  "score_changed": [],
+  "refreshed": [],
+  "human_added": [],
+  "human_removed": [],
+  "mixed_added": [],
+  "mixed_removed": [],
+  "falsepos_added": [],
+  "falsepos_removed": [],
+  "pending_added": [],
+  "pending_removed": [],
+  "appeal_changed": [
+    {
+      "handle": "kenmiryam",
+      "id": "64163139",
+      "score": 1,
+      "from": null,
+      "to": "excluded"
+    },
+    {
+      "handle": "Zhao_x_BNB",
+      "id": "100108639",
+      "score": 1,
+      "from": null,
+      "to": "excluded"
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 {
-  "latest": "2026-12-14",
+  "latest": "2026-12-28",
   "dates": [
+    "2026-12-28",
     "2026-12-14",
     "2026-11-27",
     "2026-11-26",
@@ -11,6 +12,22 @@
     "2026-11-15"
   ],
   "days": [
+    {
+      "date": "2026-12-28",
+      "added": 10,
+      "removed": 0,
+      "score_changed": 0,
+      "refreshed": 0,
+      "human_added": 0,
+      "human_removed": 0,
+      "mixed_added": 0,
+      "mixed_removed": 0,
+      "falsepos_added": 0,
+      "falsepos_removed": 0,
+      "pending_added": 0,
+      "pending_removed": 0,
+      "appeal_changed": 2
+    },
     {
       "date": "2026-12-14",
       "added": 12,
