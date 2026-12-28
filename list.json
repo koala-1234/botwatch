@@ -72,6 +72,18 @@
     "updated": "2026-12-28"
   },
   {
+    "handle": "goldenpigshome",
+    "id": "",
+    "appeal_score": 0,
+    "reporters_count": 1,
+    "score": 1,
+    "reason": "봇 의심 신호로 등재된 계정입니다.",
+    "evidence_url": "",
+    "detection_count": 0,
+    "first_reported": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  {
     "handle": "Jeoungaxi4u",
     "id": "2136355504981176320",
     "appeal_score": 0,
@@ -104,6 +116,30 @@
     "reason": "소개글이 없고 팔로워가 3명인 계정이다. 성인 알바를 모집하는 같은 틀의 글을 약 155초 간격으로 반복하고 텔레그램과 메신저 연락처를 붙인다.",
     "evidence_url": "https://x.com/luzmaria1313/status/2137204557113626882",
     "detection_count": 1,
+    "first_reported": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  {
+    "handle": "PFxK_D",
+    "id": "",
+    "appeal_score": 0,
+    "reporters_count": 1,
+    "score": 1,
+    "reason": "봇 의심 신호로 등재된 계정입니다.",
+    "evidence_url": "",
+    "detection_count": 0,
+    "first_reported": "2026-12-28",
+    "updated": "2026-12-28"
+  },
+  {
+    "handle": "timbrobro",
+    "id": "",
+    "appeal_score": 0,
+    "reporters_count": 1,
+    "score": 1,
+    "reason": "봇 의심 신호로 등재된 계정입니다.",
+    "evidence_url": "",
+    "detection_count": 0,
     "first_reported": "2026-12-28",
     "updated": "2026-12-28"
   },
